@@ -1,4 +1,4 @@
-* Differentiation to crypto lending and borrowing
+* Differentiation to Crypto Lending and Borrowing
 
 * Assumptions
 
