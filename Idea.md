@@ -1,5 +1,5 @@
-* Differentiation to Crypto Lending and Borrowing
+# Differentiation to Crypto Lending and Borrowing
 
-* Assumptions
+# Assumptions
 
-* Limitations / Scope
+# Limitations / Scope
